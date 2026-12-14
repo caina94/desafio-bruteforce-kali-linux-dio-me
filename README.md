@@ -15,7 +15,7 @@ Projeto prático desenvolvido para o desafio de Cibersegurança da DIO (*Simulan
 │   ├── pass.txt
 │   ├── smb_users.txt
 │   └── senhas_spray.txt
-└── images/
+└── images/ (armazenadas na branch `images`)
     ├── 01-kali-network-host-only.png
     ├── 02-metasploitable-network-host-only.png
     ├── 03-vms-running-boot.png
